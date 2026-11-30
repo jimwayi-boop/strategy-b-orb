@@ -1,10 +1,10 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T11:20:33.196366-05:00",
+  "generated_at": "2026-11-30T11:25:28.546131-05:00",
   "account": {
-    "cash": 342.72,
-    "equity": 88882.8,
-    "buying_power": 342.72
+    "cash": 88705.11,
+    "equity": 88705.11,
+    "buying_power": 88705.11
   },
   "market": {
     "regime": "bullish",
@@ -2706,6 +2706,10 @@
       {
         "time": "11:20",
         "equity": 88876.76
+      },
+      {
+        "time": "11:25",
+        "equity": 88705.11
       }
     ]
   },
@@ -2880,21 +2884,7 @@
       }
     }
   },
-  "positions": [
-    {
-      "symbol": "AMD",
-      "qty": 204,
-      "avg_entry": 433.99,
-      "current_price": 434.02,
-      "market_value": 88540.08,
-      "unrealized_pl": 6.04,
-      "unrealized_plpc": 0.01,
-      "stop_price": 432.75,
-      "distance_to_stop_pct": 0.29,
-      "holding_minutes": 4,
-      "side": "buy"
-    }
-  ],
+  "positions": [],
   "today_trades": [
     {
       "time": "11:20:29",
@@ -2905,19 +2895,40 @@
       "amount": 88534.04,
       "order_type": "入场",
       "client_order_id": "ORB_AMD_20261130_1796055628"
+    },
+    {
+      "time": "11:22:21",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": 204,
+      "price": 433.15,
+      "amount": 88362.39,
+      "order_type": "Trailing 止损",
+      "client_order_id": "ORB_AMD_20261130_1796055628_TRAIL"
     }
   ],
-  "realized_pnl": [],
+  "realized_pnl": [
+    {
+      "symbol": "AMD",
+      "entry_price": 433.99,
+      "exit_price": 433.15,
+      "qty": 204,
+      "reason": "Trailing 止损",
+      "pnl": -171.65,
+      "pnl_pct": -0.19,
+      "holding_minutes": 1
+    }
+  ],
   "stats": {
-    "total_trades": 0,
+    "total_trades": 1,
     "win_count": 0,
-    "loss_count": 0,
-    "win_rate": 0,
-    "total_pnl": 0,
-    "avg_pnl": 0,
+    "loss_count": 1,
+    "win_rate": 0.0,
+    "total_pnl": -171.65,
+    "avg_pnl": -171.65,
     "max_win": 0,
-    "max_loss": 0,
-    "profit_factor": null
+    "max_loss": -171.65,
+    "profit_factor": 0.0
   },
   "decisions": [
     {
@@ -3021,32 +3032,14 @@
           "detail": "数据不足，跳过"
         },
         {
-          "passed": true,
-          "icon": "✔",
-          "label": "突破量 1786 ≥ 1.5×均量 122",
-          "detail": ""
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "EMA200 对齐",
-          "detail": "数据不足，跳过"
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "VIX 过滤",
-          "detail": "数据不足，跳过"
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "突破区间高点 $434.26",
-          "detail": "入场 $434.60"
+          "passed": false,
+          "icon": "⚠",
+          "label": "冷却中",
+          "detail": "等待冷却结束"
         }
       ],
-      "action": "entry",
-      "reason": "入场 buy 204 股 @ 434.60"
+      "action": "skip",
+      "reason": "无突破信号"
     }
   ],
   "shadow_signals": [],
