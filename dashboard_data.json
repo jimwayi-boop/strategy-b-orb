@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T15:40:32.764216-05:00",
+  "generated_at": "2026-11-30T15:43:20.305226-05:00",
   "account": {
     "cash": 88705.11,
     "equity": 88705.11,
@@ -2914,6 +2914,10 @@
       {
         "time": "15:40",
         "equity": 88705.11
+      },
+      {
+        "time": "15:43",
+        "equity": 88705.11
       }
     ]
   },
@@ -3134,118 +3138,7 @@
     "max_loss": -171.65,
     "profit_factor": 0.0
   },
-  "decisions": [
-    {
-      "symbol": "TSLA",
-      "range_high": 411.9,
-      "range_low": 411.9,
-      "range_width": 0.0,
-      "range_avg_vol": 0,
-      "atr": null,
-      "gap_pct": null,
-      "ema": null,
-      "ema_slope": null,
-      "vix": null,
-      "market_regime": "bullish",
-      "steps": [
-        {
-          "passed": false,
-          "icon": "⚠",
-          "label": "区间宽度 0.00% < 0.20%",
-          "detail": "过窄"
-        }
-      ],
-      "action": "skip",
-      "reason": "区间过滤未通过"
-    },
-    {
-      "symbol": "NVDA",
-      "range_high": 147.03,
-      "range_low": 147.03,
-      "range_width": 0.0,
-      "range_avg_vol": 0,
-      "atr": null,
-      "gap_pct": null,
-      "ema": null,
-      "ema_slope": null,
-      "vix": null,
-      "market_regime": "bullish",
-      "steps": [
-        {
-          "passed": false,
-          "icon": "⚠",
-          "label": "区间宽度 0.00% < 0.20%",
-          "detail": "过窄"
-        }
-      ],
-      "action": "skip",
-      "reason": "区间过滤未通过"
-    },
-    {
-      "symbol": "META",
-      "range_high": 633.0,
-      "range_low": 632.56,
-      "range_width": 0.44000000000005457,
-      "range_avg_vol": 0,
-      "atr": null,
-      "gap_pct": null,
-      "ema": null,
-      "ema_slope": null,
-      "vix": null,
-      "market_regime": "bullish",
-      "steps": [
-        {
-          "passed": false,
-          "icon": "⚠",
-          "label": "区间宽度 0.07% < 0.20%",
-          "detail": "过窄"
-        }
-      ],
-      "action": "skip",
-      "reason": "区间过滤未通过"
-    },
-    {
-      "symbol": "AMD",
-      "range_high": 434.26,
-      "range_low": 432.32,
-      "range_width": 1.9399999999999977,
-      "range_avg_vol": 81.66666666666667,
-      "atr": 50.00964285714286,
-      "gap_pct": null,
-      "ema": null,
-      "ema_slope": null,
-      "vix": null,
-      "market_regime": "bullish",
-      "steps": [
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "区间宽度 0.45% ≥ 0.20%",
-          "detail": "$432.32 – $434.26"
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "区间 $1.94 ≤ 2×ATR $100.02",
-          "detail": ""
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "缺口过滤",
-          "detail": "数据不足，跳过"
-        },
-        {
-          "passed": false,
-          "icon": "🚫",
-          "label": "已过交易截止时间 11:30",
-          "detail": ""
-        }
-      ],
-      "action": "skip",
-      "reason": "无突破信号"
-    }
-  ],
+  "decisions": [],
   "shadow_signals": [],
   "shadow_mode": false
 }
