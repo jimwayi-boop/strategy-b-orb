@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T15:55:25.741089-05:00",
+  "generated_at": "2026-12-01T16:00:36.218169-05:00",
   "account": {
     "cash": 56035.95,
-    "equity": 88148.18,
+    "equity": 88155.35,
     "buying_power": 56035.95
   },
   "market": {
@@ -3006,6 +3006,10 @@
       {
         "time": "15:55",
         "equity": 88149.2
+      },
+      {
+        "time": "16:00",
+        "equity": 88163.55
       }
     ]
   },
@@ -3189,13 +3193,13 @@
       "symbol": "NVDA",
       "qty": 205,
       "avg_entry": 159.0,
-      "current_price": 156.65,
-      "market_value": 32112.22,
-      "unrealized_pl": -483.14,
-      "unrealized_plpc": -1.48,
+      "current_price": 156.68,
+      "market_value": 32119.4,
+      "unrealized_pl": -475.97,
+      "unrealized_plpc": -1.46,
       "stop_price": null,
       "distance_to_stop_pct": null,
-      "holding_minutes": 358,
+      "holding_minutes": 363,
       "side": "buy"
     }
   ],
