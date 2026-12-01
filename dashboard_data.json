@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:45:30.518077-05:00",
+  "generated_at": "2026-12-01T09:55:25.641824-05:00",
   "account": {
     "cash": 88703.27,
     "equity": 88703.27,
@@ -2706,6 +2706,10 @@
       {
         "time": "09:45",
         "equity": 88703.27
+      },
+      {
+        "time": "09:55",
+        "equity": 88703.27
       }
     ]
   },
@@ -2915,20 +2919,20 @@
         {
           "passed": false,
           "icon": "🚫",
-          "label": "开盘区间未完成",
+          "label": "无法获取开盘区间数据",
           "detail": ""
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "无区间数据"
     },
     {
       "symbol": "NVDA",
-      "range_high": null,
-      "range_low": null,
-      "range_width": null,
-      "range_avg_vol": null,
-      "atr": null,
+      "range_high": 157.98,
+      "range_low": 157.17,
+      "range_width": 0.8100000000000023,
+      "range_avg_vol": 216.66666666666666,
+      "atr": 14.574999999999998,
       "gap_pct": null,
       "ema": null,
       "ema_slope": null,
@@ -2936,21 +2940,33 @@
       "market_regime": "bullish",
       "steps": [
         {
-          "passed": false,
-          "icon": "🚫",
-          "label": "开盘区间未完成",
+          "passed": true,
+          "icon": "✔",
+          "label": "区间宽度 0.52% ≥ 0.20%",
+          "detail": "$157.17 – $157.98"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "区间 $0.81 ≤ 2×ATR $29.15",
           "detail": ""
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "缺口过滤",
+          "detail": "数据不足，跳过"
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "无突破信号"
     },
     {
       "symbol": "META",
-      "range_high": null,
-      "range_low": null,
-      "range_width": null,
-      "range_avg_vol": null,
+      "range_high": 635.16,
+      "range_low": 635.16,
+      "range_width": 0.0,
+      "range_avg_vol": 0,
       "atr": null,
       "gap_pct": null,
       "ema": null,
@@ -2960,13 +2976,13 @@
       "steps": [
         {
           "passed": false,
-          "icon": "🚫",
-          "label": "开盘区间未完成",
-          "detail": ""
+          "icon": "⚠",
+          "label": "区间宽度 0.00% < 0.20%",
+          "detail": "过窄"
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "区间过滤未通过"
     },
     {
       "symbol": "AMD",
@@ -2984,12 +3000,12 @@
         {
           "passed": false,
           "icon": "🚫",
-          "label": "开盘区间未完成",
+          "label": "无法获取开盘区间数据",
           "detail": ""
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "无区间数据"
     }
   ],
   "shadow_signals": [],
