@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T12:25:34.615154-05:00",
+  "generated_at": "2026-12-01T12:30:36.230596-05:00",
   "account": {
     "cash": 56035.95,
-    "equity": 88290.65,
+    "equity": 88291.68,
     "buying_power": 56035.95
   },
   "market": {
@@ -2830,6 +2830,10 @@
       {
         "time": "12:25",
         "equity": 88303.75
+      },
+      {
+        "time": "12:30",
+        "equity": 88292.7
       }
     ]
   },
@@ -3014,12 +3018,12 @@
       "qty": 205,
       "avg_entry": 159.0,
       "current_price": 157.34,
-      "market_value": 32254.7,
-      "unrealized_pl": -340.67,
+      "market_value": 32255.72,
+      "unrealized_pl": -339.64,
       "unrealized_plpc": -1.04,
       "stop_price": null,
       "distance_to_stop_pct": null,
-      "holding_minutes": 148,
+      "holding_minutes": 153,
       "side": "buy"
     }
   ],
