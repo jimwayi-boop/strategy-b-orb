@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:55:25.641824-05:00",
+  "generated_at": "2026-12-01T10:00:56.363226-05:00",
   "account": {
-    "cash": 88703.27,
-    "equity": 88703.27,
-    "buying_power": 88703.27
+    "cash": 39406.89,
+    "equity": 88693.79,
+    "buying_power": 30288.02
   },
   "market": {
     "regime": "bullish",
@@ -2710,6 +2710,10 @@
       {
         "time": "09:55",
         "equity": 88703.27
+      },
+      {
+        "time": "10:00",
+        "equity": 88703.27
       }
     ]
   },
@@ -2888,7 +2892,21 @@
       }
     }
   },
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "NVDA",
+      "qty": 310,
+      "avg_entry": 159.02,
+      "current_price": 158.99,
+      "market_value": 49286.9,
+      "unrealized_pl": -9.48,
+      "unrealized_plpc": -0.02,
+      "stop_price": 158.44,
+      "distance_to_stop_pct": 0.35,
+      "holding_minutes": 0,
+      "side": "buy"
+    }
+  ],
   "today_trades": [],
   "realized_pnl": [],
   "stats": {
@@ -2956,10 +2974,34 @@
           "icon": "✔",
           "label": "缺口过滤",
           "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "突破量 19599 ≥ 1.5×均量 325",
+          "detail": ""
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "EMA200 对齐",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "VIX 过滤",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "突破区间高点 $157.98",
+          "detail": "入场 $159.82"
         }
       ],
-      "action": "skip",
-      "reason": "无突破信号"
+      "action": "entry",
+      "reason": "入场 buy 367 股 @ 159.82"
     },
     {
       "symbol": "META",
