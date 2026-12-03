@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T23:55:24.563515-05:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:30:32.120925-05:00",
   "account": {
-    "cash": 87133.91,
-    "equity": 87133.91,
-    "buying_power": 87133.91
+    "cash": 87133.25,
+    "equity": 87133.25,
+    "buying_power": 87133.25
   },
   "market": {
     "regime": "bullish",
@@ -14,712 +14,6 @@
     "eod_close": "15:43"
   },
   "equity_history": {
-    "2026-11-26": [
-      {
-        "time": "09:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "09:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "09:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "09:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "09:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "09:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "10:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "11:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "12:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "13:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "14:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:43",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:44",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "15:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "16:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "17:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "18:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "19:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "20:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "21:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "22:55",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:00",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:05",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:10",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:15",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:20",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:25",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:30",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:35",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:40",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:45",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:50",
-        "equity": 87688.6
-      },
-      {
-        "time": "23:55",
-        "equity": 87688.6
-      }
-    ],
     "2026-11-27": [
       {
         "time": "09:30",
@@ -3399,10 +2693,16 @@
         "time": "23:55",
         "equity": 87133.91
       }
+    ],
+    "2026-12-03": [
+      {
+        "time": "09:30",
+        "equity": 87133.25
+      }
     ]
   },
   "period_pnl": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-03",
     "month": {
       "TSLA": {
         "pnl": 0.0,
@@ -3411,8 +2711,8 @@
         "win_rate": 0
       },
       "NVDA": {
-        "pnl": -71.95,
-        "trades": 1,
+        "pnl": -1568.82,
+        "trades": 2,
         "wins": 0,
         "win_rate": 0.0
       },
@@ -3429,8 +2729,8 @@
         "win_rate": 0
       },
       "__total__": {
-        "pnl": -71.95,
-        "trades": 1,
+        "pnl": -1568.82,
+        "trades": 2,
         "wins": 0,
         "win_rate": 0.0
       }
@@ -3443,10 +2743,10 @@
         "win_rate": 33.33
       },
       "NVDA": {
-        "pnl": 123.82,
-        "trades": 12,
+        "pnl": -1373.05,
+        "trades": 13,
         "wins": 4,
-        "win_rate": 33.33
+        "win_rate": 30.77
       },
       "META": {
         "pnl": 1295.83,
@@ -3461,10 +2761,10 @@
         "win_rate": 57.14
       },
       "__total__": {
-        "pnl": -11593.96,
-        "trades": 32,
+        "pnl": -13090.83,
+        "trades": 33,
         "wins": 13,
-        "win_rate": 40.62
+        "win_rate": 39.39
       }
     },
     "year": {
@@ -3475,10 +2775,10 @@
         "win_rate": 40.0
       },
       "NVDA": {
-        "pnl": -595.7,
-        "trades": 13,
+        "pnl": -2092.57,
+        "trades": 14,
         "wins": 4,
-        "win_rate": 30.77
+        "win_rate": 28.57
       },
       "META": {
         "pnl": 2377.22,
@@ -3493,10 +2793,10 @@
         "win_rate": 50.0
       },
       "__total__": {
-        "pnl": -11328.51,
-        "trades": 38,
+        "pnl": -12825.38,
+        "trades": 39,
         "wins": 16,
-        "win_rate": 42.11
+        "win_rate": 41.03
       }
     },
     "cumulative": {
@@ -3511,7 +2811,7 @@
           265.45,
           -430.0,
           -11256.56,
-          -11328.51
+          -12825.38
         ]
       },
       "week": {
@@ -3537,7 +2837,7 @@
           -13795.53,
           -13844.61,
           -11084.91,
-          -11328.51
+          -12825.38
         ]
       },
       "day": {
@@ -3557,7 +2857,8 @@
           "2026-11-23",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02"
         ],
         "data": [
           410.66,
@@ -3575,24 +2876,14 @@
           -12276.71,
           -11084.91,
           -11256.56,
-          -11328.51
+          -11328.51,
+          -12825.38
         ]
       }
     }
   },
   "positions": [],
-  "today_trades": [
-    {
-      "time": "09:54:45",
-      "symbol": "NVDA",
-      "side": "sell",
-      "qty": 205,
-      "price": 151.7,
-      "amount": 31098.5,
-      "order_type": "补挂 Trailing",
-      "client_order_id": "ORB_NVDA_20261202_TRAIL_RE"
-    }
-  ],
+  "today_trades": [],
   "realized_pnl": [],
   "stats": {
     "total_trades": 0,
@@ -3605,7 +2896,100 @@
     "max_loss": 0,
     "profit_factor": null
   },
-  "decisions": [],
+  "decisions": [
+    {
+      "symbol": "TSLA",
+      "range_high": null,
+      "range_low": null,
+      "range_width": null,
+      "range_avg_vol": null,
+      "atr": null,
+      "gap_pct": null,
+      "ema": null,
+      "ema_slope": null,
+      "vix": null,
+      "market_regime": "bullish",
+      "steps": [
+        {
+          "passed": false,
+          "icon": "🚫",
+          "label": "开盘区间未完成",
+          "detail": ""
+        }
+      ],
+      "action": "skip",
+      "reason": "开盘区间未完成"
+    },
+    {
+      "symbol": "NVDA",
+      "range_high": null,
+      "range_low": null,
+      "range_width": null,
+      "range_avg_vol": null,
+      "atr": null,
+      "gap_pct": null,
+      "ema": null,
+      "ema_slope": null,
+      "vix": null,
+      "market_regime": "bullish",
+      "steps": [
+        {
+          "passed": false,
+          "icon": "🚫",
+          "label": "开盘区间未完成",
+          "detail": ""
+        }
+      ],
+      "action": "skip",
+      "reason": "开盘区间未完成"
+    },
+    {
+      "symbol": "META",
+      "range_high": null,
+      "range_low": null,
+      "range_width": null,
+      "range_avg_vol": null,
+      "atr": null,
+      "gap_pct": null,
+      "ema": null,
+      "ema_slope": null,
+      "vix": null,
+      "market_regime": "bullish",
+      "steps": [
+        {
+          "passed": false,
+          "icon": "🚫",
+          "label": "开盘区间未完成",
+          "detail": ""
+        }
+      ],
+      "action": "skip",
+      "reason": "开盘区间未完成"
+    },
+    {
+      "symbol": "AMD",
+      "range_high": null,
+      "range_low": null,
+      "range_width": null,
+      "range_avg_vol": null,
+      "atr": null,
+      "gap_pct": null,
+      "ema": null,
+      "ema_slope": null,
+      "vix": null,
+      "market_regime": "bullish",
+      "steps": [
+        {
+          "passed": false,
+          "icon": "🚫",
+          "label": "开盘区间未完成",
+          "detail": ""
+        }
+      ],
+      "action": "skip",
+      "reason": "开盘区间未完成"
+    }
+  ],
   "shadow_signals": [],
   "shadow_mode": false
 }
