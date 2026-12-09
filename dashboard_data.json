@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T09:45:25.535099-05:00",
+  "generated_at": "2026-12-09T09:50:29.172765-05:00",
   "account": {
-    "cash": 87133.25,
-    "equity": 87133.25,
-    "buying_power": 87133.25
+    "cash": 151.85,
+    "equity": 87091.01,
+    "buying_power": 151.85
   },
   "market": {
     "regime": "bullish",
@@ -2602,6 +2602,10 @@
       {
         "time": "09:45",
         "equity": 87133.25
+      },
+      {
+        "time": "09:50",
+        "equity": 87133.25
       }
     ]
   },
@@ -2786,8 +2790,33 @@
       }
     }
   },
-  "positions": [],
-  "today_trades": [],
+  "positions": [
+    {
+      "symbol": "META",
+      "qty": 132,
+      "avg_entry": 658.95,
+      "current_price": 658.63,
+      "market_value": 86939.16,
+      "unrealized_pl": -42.24,
+      "unrealized_plpc": -0.05,
+      "stop_price": 656.65,
+      "distance_to_stop_pct": 0.3,
+      "holding_minutes": 4,
+      "side": "buy"
+    }
+  ],
+  "today_trades": [
+    {
+      "time": "09:50:27",
+      "symbol": "META",
+      "side": "buy",
+      "qty": 132,
+      "price": 658.95,
+      "amount": 86981.4,
+      "order_type": "入场",
+      "client_order_id": "ORB_META_20261209_1796827825"
+    }
+  ],
   "realized_pnl": [],
   "stats": {
     "total_trades": 0,
@@ -2817,19 +2846,19 @@
         {
           "passed": false,
           "icon": "🚫",
-          "label": "开盘区间未完成",
+          "label": "无法获取开盘区间数据",
           "detail": ""
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "无区间数据"
     },
     {
       "symbol": "NVDA",
-      "range_high": null,
-      "range_low": null,
-      "range_width": null,
-      "range_avg_vol": null,
+      "range_high": 131.82,
+      "range_low": 131.82,
+      "range_width": 0.0,
+      "range_avg_vol": 0,
       "atr": null,
       "gap_pct": null,
       "ema": null,
@@ -2839,21 +2868,21 @@
       "steps": [
         {
           "passed": false,
-          "icon": "🚫",
-          "label": "开盘区间未完成",
-          "detail": ""
+          "icon": "⚠",
+          "label": "区间宽度 0.00% < 0.20%",
+          "detail": "过窄"
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "区间过滤未通过"
     },
     {
       "symbol": "META",
-      "range_high": null,
-      "range_low": null,
-      "range_width": null,
-      "range_avg_vol": null,
-      "atr": null,
+      "range_high": 657.5,
+      "range_low": 655.98,
+      "range_width": 1.5199999999999818,
+      "range_avg_vol": 123.33333333333333,
+      "atr": 26.288214285714282,
       "gap_pct": null,
       "ema": null,
       "ema_slope": null,
@@ -2861,14 +2890,50 @@
       "market_regime": "bullish",
       "steps": [
         {
-          "passed": false,
-          "icon": "🚫",
-          "label": "开盘区间未完成",
+          "passed": true,
+          "icon": "✔",
+          "label": "区间宽度 0.23% ≥ 0.20%",
+          "detail": "$655.98 – $657.50"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "区间 $1.52 ≤ 2×ATR $52.58",
           "detail": ""
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "缺口过滤",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "突破量 1374 ≥ 1.5×均量 185",
+          "detail": ""
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "EMA200 对齐",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "VIX 过滤",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "突破区间高点 $657.50",
+          "detail": "入场 $658.32"
         }
       ],
-      "action": "skip",
-      "reason": "开盘区间未完成"
+      "action": "entry",
+      "reason": "入场 buy 132 股 @ 658.32"
     },
     {
       "symbol": "AMD",
@@ -2886,12 +2951,12 @@
         {
           "passed": false,
           "icon": "🚫",
-          "label": "开盘区间未完成",
+          "label": "无法获取开盘区间数据",
           "detail": ""
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "无区间数据"
     }
   ],
   "shadow_signals": [],
