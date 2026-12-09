@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T09:55:26.279781-05:00",
+  "generated_at": "2026-12-09T10:00:46.042877-05:00",
   "account": {
-    "cash": 86856.05,
-    "equity": 86856.05,
-    "buying_power": 86856.05
+    "cash": 422.25,
+    "equity": 86785.31,
+    "buying_power": 422.25
   },
   "market": {
     "regime": "bullish",
@@ -2610,6 +2610,10 @@
       {
         "time": "09:55",
         "equity": 86856.05
+      },
+      {
+        "time": "10:00",
+        "equity": 86856.05
       }
     ]
   },
@@ -2794,7 +2798,21 @@
       }
     }
   },
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "META",
+      "qty": 131,
+      "avg_entry": 659.8,
+      "current_price": 659.26,
+      "market_value": 86363.06,
+      "unrealized_pl": -70.74,
+      "unrealized_plpc": -0.08,
+      "stop_price": 657.36,
+      "distance_to_stop_pct": 0.29,
+      "holding_minutes": 14,
+      "side": "buy"
+    }
+  ],
   "today_trades": [
     {
       "time": "09:50:27",
@@ -2815,6 +2833,16 @@
       "amount": 86704.2,
       "order_type": "Trailing 止损",
       "client_order_id": "ORB_META_20261209_1796827825_TRAIL"
+    },
+    {
+      "time": "10:00:42",
+      "symbol": "META",
+      "side": "buy",
+      "qty": 131,
+      "price": 659.8,
+      "amount": 86433.8,
+      "order_type": "入场",
+      "client_order_id": "ORB_META_20261209_1796828441"
     }
   ],
   "realized_pnl": [
@@ -2919,14 +2947,32 @@
           "detail": "数据不足，跳过"
         },
         {
-          "passed": false,
-          "icon": "⚠",
-          "label": "冷却中",
-          "detail": "等待冷却结束"
+          "passed": true,
+          "icon": "✔",
+          "label": "突破量 2009 ≥ 1.5×均量 185",
+          "detail": ""
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "EMA200 对齐",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "VIX 过滤",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "突破区间高点 $657.50",
+          "detail": "入场 $660.49"
         }
       ],
-      "action": "skip",
-      "reason": "无突破信号"
+      "action": "entry",
+      "reason": "入场 buy 131 股 @ 660.49"
     },
     {
       "symbol": "AMD",
