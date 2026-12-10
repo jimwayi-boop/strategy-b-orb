@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:55:23.858392-05:00",
+  "generated_at": "2026-12-10T10:00:59.344253-05:00",
   "account": {
     "cash": 86606.97,
     "equity": 86606.97,
-    "buying_power": 86606.97
+    "buying_power": 318.86
   },
   "market": {
     "regime": "bullish",
@@ -2610,6 +2610,10 @@
       {
         "time": "09:55",
         "equity": 86606.97
+      },
+      {
+        "time": "10:00",
+        "equity": 86606.97
       }
     ]
   },
@@ -2923,14 +2927,32 @@
           "detail": "数据不足，跳过"
         },
         {
-          "passed": false,
-          "icon": "⚠",
-          "label": "冷却中",
-          "detail": "等待冷却结束"
+          "passed": true,
+          "icon": "✔",
+          "label": "突破量 2090 ≥ 1.5×均量 114",
+          "detail": ""
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "EMA200 对齐",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "VIX 过滤",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "突破区间高点 $659.77",
+          "detail": "入场 $668.23"
         }
       ],
-      "action": "skip",
-      "reason": "无突破信号"
+      "action": "entry",
+      "reason": "入场 buy 129 股 @ 668.23"
     },
     {
       "symbol": "AMD",
