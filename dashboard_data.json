@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:45:28.458088-05:00",
+  "generated_at": "2026-12-10T09:50:33.045525-05:00",
   "account": {
-    "cash": 86568.2,
-    "equity": 86568.2,
-    "buying_power": 86568.2
+    "cash": 302.1,
+    "equity": 86456.04,
+    "buying_power": 302.1
   },
   "market": {
     "regime": "bullish",
@@ -2602,6 +2602,10 @@
       {
         "time": "09:45",
         "equity": 86568.2
+      },
+      {
+        "time": "09:50",
+        "equity": 86568.2
       }
     ]
   },
@@ -2790,8 +2794,33 @@
       }
     }
   },
-  "positions": [],
-  "today_trades": [],
+  "positions": [
+    {
+      "symbol": "META",
+      "qty": 129,
+      "avg_entry": 668.73,
+      "current_price": 667.86,
+      "market_value": 86153.94,
+      "unrealized_pl": -112.16,
+      "unrealized_plpc": -0.13,
+      "stop_price": 665.86,
+      "distance_to_stop_pct": 0.3,
+      "holding_minutes": 4,
+      "side": "buy"
+    }
+  ],
+  "today_trades": [
+    {
+      "time": "09:50:30",
+      "symbol": "META",
+      "side": "buy",
+      "qty": 129,
+      "price": 668.73,
+      "amount": 86266.1,
+      "order_type": "入场",
+      "client_order_id": "ORB_META_20261210_1796914226"
+    }
+  ],
   "realized_pnl": [],
   "stats": {
     "total_trades": 0,
@@ -2807,10 +2836,10 @@
   "decisions": [
     {
       "symbol": "TSLA",
-      "range_high": null,
-      "range_low": null,
-      "range_width": null,
-      "range_avg_vol": null,
+      "range_high": 350.81,
+      "range_low": 350.74,
+      "range_width": 0.06999999999999318,
+      "range_avg_vol": 0,
       "atr": null,
       "gap_pct": null,
       "ema": null,
@@ -2820,20 +2849,20 @@
       "steps": [
         {
           "passed": false,
-          "icon": "🚫",
-          "label": "开盘区间未完成",
-          "detail": ""
+          "icon": "⚠",
+          "label": "区间宽度 0.02% < 0.20%",
+          "detail": "过窄"
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "区间过滤未通过"
     },
     {
       "symbol": "NVDA",
-      "range_high": null,
-      "range_low": null,
-      "range_width": null,
-      "range_avg_vol": null,
+      "range_high": 132.53,
+      "range_low": 132.39,
+      "range_width": 0.14000000000001478,
+      "range_avg_vol": 0,
       "atr": null,
       "gap_pct": null,
       "ema": null,
@@ -2843,21 +2872,21 @@
       "steps": [
         {
           "passed": false,
-          "icon": "🚫",
-          "label": "开盘区间未完成",
-          "detail": ""
+          "icon": "⚠",
+          "label": "区间宽度 0.11% < 0.20%",
+          "detail": "过窄"
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "区间过滤未通过"
     },
     {
       "symbol": "META",
-      "range_high": null,
-      "range_low": null,
-      "range_width": null,
-      "range_avg_vol": null,
-      "atr": null,
+      "range_high": 659.77,
+      "range_low": 656.0,
+      "range_width": 3.769999999999982,
+      "range_avg_vol": 76.0,
+      "atr": 27.150357142857136,
       "gap_pct": null,
       "ema": null,
       "ema_slope": null,
@@ -2865,21 +2894,57 @@
       "market_regime": "bullish",
       "steps": [
         {
-          "passed": false,
-          "icon": "🚫",
-          "label": "开盘区间未完成",
+          "passed": true,
+          "icon": "✔",
+          "label": "区间宽度 0.57% ≥ 0.20%",
+          "detail": "$656.00 – $659.77"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "区间 $3.77 ≤ 2×ATR $54.30",
           "detail": ""
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "缺口过滤",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "突破量 5557 ≥ 1.5×均量 114",
+          "detail": ""
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "EMA200 对齐",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "VIX 过滤",
+          "detail": "数据不足，跳过"
+        },
+        {
+          "passed": true,
+          "icon": "✔",
+          "label": "突破区间高点 $659.77",
+          "detail": "入场 $668.25"
         }
       ],
-      "action": "skip",
-      "reason": "开盘区间未完成"
+      "action": "entry",
+      "reason": "入场 buy 129 股 @ 668.25"
     },
     {
       "symbol": "AMD",
-      "range_high": null,
-      "range_low": null,
-      "range_width": null,
-      "range_avg_vol": null,
+      "range_high": 429.82,
+      "range_low": 429.69,
+      "range_width": 0.12999999999999545,
+      "range_avg_vol": 0,
       "atr": null,
       "gap_pct": null,
       "ema": null,
@@ -2889,13 +2954,13 @@
       "steps": [
         {
           "passed": false,
-          "icon": "🚫",
-          "label": "开盘区间未完成",
-          "detail": ""
+          "icon": "⚠",
+          "label": "区间宽度 0.03% < 0.20%",
+          "detail": "过窄"
         }
       ],
       "action": "skip",
-      "reason": "开盘区间未完成"
+      "reason": "区间过滤未通过"
     }
   ],
   "shadow_signals": [],
