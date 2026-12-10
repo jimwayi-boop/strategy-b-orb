@@ -1,9 +1,9 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T15:40:37.561195-05:00",
+  "generated_at": "2026-12-10T15:43:26.426531-05:00",
   "account": {
     "cash": 377.85,
-    "equity": 83986.62,
+    "equity": 83889.87,
     "buying_power": 377.85
   },
   "market": {
@@ -2886,6 +2886,10 @@
       {
         "time": "15:40",
         "equity": 83995.65
+      },
+      {
+        "time": "15:43",
+        "equity": 83905.35
       }
     ]
   },
@@ -3079,13 +3083,13 @@
       "symbol": "META",
       "qty": 129,
       "avg_entry": 668.44,
-      "current_price": 648.13,
-      "market_value": 83608.77,
-      "unrealized_pl": -2620.35,
-      "unrealized_plpc": -3.04,
+      "current_price": 647.38,
+      "market_value": 83512.02,
+      "unrealized_pl": -2717.1,
+      "unrealized_plpc": -3.15,
       "stop_price": null,
       "distance_to_stop_pct": null,
-      "holding_minutes": 354,
+      "holding_minutes": 356,
       "side": "buy"
     }
   ],
@@ -3144,77 +3148,7 @@
     "max_loss": 0,
     "profit_factor": null
   },
-  "decisions": [
-    {
-      "symbol": "TSLA",
-      "range_high": 350.81,
-      "range_low": 350.74,
-      "range_width": 0.06999999999999318,
-      "range_avg_vol": 0,
-      "atr": null,
-      "gap_pct": null,
-      "ema": null,
-      "ema_slope": null,
-      "vix": null,
-      "market_regime": "bullish",
-      "steps": [
-        {
-          "passed": false,
-          "icon": "⚠",
-          "label": "区间宽度 0.02% < 0.20%",
-          "detail": "过窄"
-        }
-      ],
-      "action": "skip",
-      "reason": "区间过滤未通过"
-    },
-    {
-      "symbol": "NVDA",
-      "range_high": 132.53,
-      "range_low": 132.39,
-      "range_width": 0.14000000000001478,
-      "range_avg_vol": 0,
-      "atr": null,
-      "gap_pct": null,
-      "ema": null,
-      "ema_slope": null,
-      "vix": null,
-      "market_regime": "bullish",
-      "steps": [
-        {
-          "passed": false,
-          "icon": "⚠",
-          "label": "区间宽度 0.11% < 0.20%",
-          "detail": "过窄"
-        }
-      ],
-      "action": "skip",
-      "reason": "区间过滤未通过"
-    },
-    {
-      "symbol": "AMD",
-      "range_high": 429.82,
-      "range_low": 429.69,
-      "range_width": 0.12999999999999545,
-      "range_avg_vol": 0,
-      "atr": null,
-      "gap_pct": null,
-      "ema": null,
-      "ema_slope": null,
-      "vix": null,
-      "market_regime": "bullish",
-      "steps": [
-        {
-          "passed": false,
-          "icon": "⚠",
-          "label": "区间宽度 0.03% < 0.20%",
-          "detail": "过窄"
-        }
-      ],
-      "action": "skip",
-      "reason": "区间过滤未通过"
-    }
-  ],
+  "decisions": [],
   "shadow_signals": [],
   "shadow_mode": false
 }
