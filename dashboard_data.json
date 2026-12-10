@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T10:00:59.344253-05:00",
+  "generated_at": "2026-12-10T10:05:27.322365-05:00",
   "account": {
-    "cash": 86606.97,
-    "equity": 86606.97,
-    "buying_power": 318.86
+    "cash": 377.85,
+    "equity": 86149.31,
+    "buying_power": 377.85
   },
   "market": {
     "regime": "bullish",
@@ -2614,6 +2614,10 @@
       {
         "time": "10:00",
         "equity": 86606.97
+      },
+      {
+        "time": "10:05",
+        "equity": 86133.12
       }
     ]
   },
@@ -2802,7 +2806,21 @@
       }
     }
   },
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "META",
+      "qty": 129,
+      "avg_entry": 668.44,
+      "current_price": 664.89,
+      "market_value": 85771.46,
+      "unrealized_pl": -457.67,
+      "unrealized_plpc": -0.53,
+      "stop_price": null,
+      "distance_to_stop_pct": null,
+      "holding_minutes": 18,
+      "side": "buy"
+    }
+  ],
   "today_trades": [
     {
       "time": "09:50:30",
@@ -2823,6 +2841,16 @@
       "amount": 86304.87,
       "order_type": "Trailing 止损",
       "client_order_id": "ORB_META_20261210_1796914226_TRAIL"
+    },
+    {
+      "time": "10:01:53",
+      "symbol": "META",
+      "side": "buy",
+      "qty": 129,
+      "price": 668.44,
+      "amount": 86229.12,
+      "order_type": "入场",
+      "client_order_id": "ORB_META_20261210_1796914839"
     }
   ],
   "realized_pnl": [
@@ -2894,65 +2922,6 @@
       ],
       "action": "skip",
       "reason": "区间过滤未通过"
-    },
-    {
-      "symbol": "META",
-      "range_high": 659.77,
-      "range_low": 656.0,
-      "range_width": 3.769999999999982,
-      "range_avg_vol": 76.0,
-      "atr": 27.150357142857136,
-      "gap_pct": null,
-      "ema": null,
-      "ema_slope": null,
-      "vix": null,
-      "market_regime": "bullish",
-      "steps": [
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "区间宽度 0.57% ≥ 0.20%",
-          "detail": "$656.00 – $659.77"
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "区间 $3.77 ≤ 2×ATR $54.30",
-          "detail": ""
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "缺口过滤",
-          "detail": "数据不足，跳过"
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "突破量 2090 ≥ 1.5×均量 114",
-          "detail": ""
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "EMA200 对齐",
-          "detail": "数据不足，跳过"
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "VIX 过滤",
-          "detail": "数据不足，跳过"
-        },
-        {
-          "passed": true,
-          "icon": "✔",
-          "label": "突破区间高点 $659.77",
-          "detail": "入场 $668.23"
-        }
-      ],
-      "action": "entry",
-      "reason": "入场 buy 129 股 @ 668.23"
     },
     {
       "symbol": "AMD",
