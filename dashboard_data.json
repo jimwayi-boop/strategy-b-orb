@@ -1,9 +1,9 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T16:25:24.368122-05:00",
+  "generated_at": "2026-12-11T16:30:30.276618-05:00",
   "account": {
     "cash": 376.06,
-    "equity": 89076.46,
+    "equity": 89120.32,
     "buying_power": 376.06
   },
   "market": {
@@ -3010,6 +3010,10 @@
       {
         "time": "16:25",
         "equity": 89076.46
+      },
+      {
+        "time": "16:30",
+        "equity": 89120.32
       }
     ]
   },
@@ -3205,10 +3209,10 @@
       "symbol": "META",
       "qty": 129,
       "avg_entry": 668.44,
-      "current_price": 687.6,
-      "market_value": 88700.4,
-      "unrealized_pl": 2471.28,
-      "unrealized_plpc": 2.87,
+      "current_price": 687.94,
+      "market_value": 88744.26,
+      "unrealized_pl": 2515.14,
+      "unrealized_plpc": 2.92,
       "stop_price": null,
       "distance_to_stop_pct": null,
       "holding_minutes": 0,
